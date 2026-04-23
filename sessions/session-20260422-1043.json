@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "upload-card __rec_h",
+      "testid": "",
+      "text": "Upload Your Resume\n\nUse the latest version for the best results!\n\n+ Choose file (.pdf only, max file",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 3,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 3
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .upload-card",
+      "expr": "page.locator('.upload-card').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  }
+]

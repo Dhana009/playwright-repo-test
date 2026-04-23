@@ -1,0 +1,113 @@
+[
+  {
+    "mode": "click",
+    "data": {
+      "tag": "h1",
+      "id": "",
+      "className": "hero-title __rec_h",
+      "testid": "",
+      "text": "Is Your Resume AI-Ready?\n\nFind Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready?\\n\\nFind Out in Just a Minute.' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "wait-for-element",
+    "timeoutMs": 60000,
+    "data": {
+      "tag": "",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": ""
+    },
+    "best": {
+      "p": 98,
+      "label": "intent-llm",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready? Find Out in Just a Minute.' })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "Is Your Resume AI-Ready? Find Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": ""
+    },
+    "best": {
+      "p": 98,
+      "label": "intent-llm",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready? Find Out in Just a Minute.' })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  }
+]

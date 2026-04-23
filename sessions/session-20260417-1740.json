@@ -1,0 +1,222 @@
+[
+  {
+    "mode": "click",
+    "data": {
+      "tag": "h3",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-h3 text-center m-auto css-1rwh0xx __rec_h",
+      "testid": "resume-analysis-landing__heading",
+      "text": "Craft the Resume FAANG\nRecruiters Want.",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis landing heading",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-landing__heading"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": 0
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/h3",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-landing__heading').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-body1 mt-6 text-center hidden md:block css-4kdt5n __rec_h",
+      "testid": "resume-analysis-landing__subtitle",
+      "text": "Fine tune your resume with insights from FAANG+ recruiters.",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis landing subtitle",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-landing__subtitle"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": 1
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/p",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-landing__subtitle').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "resume-analysis-stepper",
+      "text": "Upload Your Resume\n\nMake sure to use the latest versions of your resume to get the best results.\n\nCh",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis stepper",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-stepper",
+        "data-sentry-component": "ResumeAnalysisStepper",
+        "data-sentry-source-file": "index.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation4 MuiCard-root m-auto overflow-visible max-w-[700px] mt-6 md:mt-12 css-9uvvgb",
+          "testid": "resume-analysis-page__stepper-card",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": -1
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-stepper').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth py-2 capitalize mt-6 md:mt-8 css-1wtdko __rec_h",
+      "testid": "resume-upload__proceed-btn",
+      "text": "Proceed",
+      "placeholder": "",
+      "ariaLabel": "Proceed",
+      "role": "",
+      "inputType": "button",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-upload__proceed-btn",
+        "data-sentry-element": "Button",
+        "data-sentry-source-file": "ResumeUpload.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "flex gap-4 MuiBox-root css-0",
+          "testid": "resume-upload__actions",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div[2]/button",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-upload__proceed-btn').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": false
+    }
+  }
+]

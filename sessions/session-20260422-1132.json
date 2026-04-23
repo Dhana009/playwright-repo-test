@@ -1,0 +1,881 @@
+[
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "h1",
+      "id": "",
+      "className": "hero-title __rec_h",
+      "testid": "",
+      "text": "Is Your Resume AI-Ready?\n\nFind Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready?\\n\\nFind Out in Just a Minute.' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "What exactly does the AI Resume Analyzer do?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "How accurate is the AI-Readiness Score?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[2]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "What file formats can I upload for resume analysis?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[3]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Is the resume analysis tool really free?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[4]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Will my resume details remain private?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[5]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Can the analyzer predict my salary after learning AI skills?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[6]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "What makes this resume analyzer different from others available online?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[7]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Who should use this AI Resume Analyzer?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[8]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "How quickly will I get my analysis after uploading my resume?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[9]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Will the analyzer suggest specific AI courses or certifications?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[10]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Can I re-upload my resume after making improvements?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[11]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "How often should I analyze my resume?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[12]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "Does this analyzer guarantee an interview with FAANG+ companies?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[13]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "What does the personalized career roadmap include?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[14]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "faq-question __rec_h",
+      "testid": "",
+      "text": "How do you determine the skill gaps?",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-item",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "faq-list",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "faq container section-top-p-0 nitro-offscreen",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section[4]/div[2]/div[15]/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .faq-question",
+      "expr": "page.locator('.faq-question').filter({ visible: true }).first()",
+      "total": 15,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  }
+]

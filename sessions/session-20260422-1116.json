@@ -1,0 +1,640 @@
+[
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "h1",
+      "id": "",
+      "className": "hero-title __rec_h",
+      "testid": "",
+      "text": "Is Your Resume AI-Ready?\n\nFind Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready?\\n\\nFind Out in Just a Minute.' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "upload-card __rec_h",
+      "testid": "",
+      "text": "Upload Your Resume\n\nUse the latest version for the best results!\n\n+ Choose file (.pdf only, max file",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 3,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 3
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .upload-card",
+      "expr": "page.locator('.upload-card').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "uploadArea",
+      "className": "upload-area __rec_h",
+      "testid": "",
+      "text": "+ Choose file (.pdf only, max file size 3MB)",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 2,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "upload-card",
+          "testid": "",
+          "childIndex": 2
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "//*[@id=\"uploadArea\"]",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 5,
+      "label": "CSS #id",
+      "expr": "page.locator('#uploadArea').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "upload",
+    "filePath": "/Users/apple/Downloads/Name_ Arjun Mehta (5).pdf",
+    "data": {
+      "tag": "input",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "file",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": "/input"
+    },
+    "best": null
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "btn btn-gradian btn-full __rec_h",
+      "testid": "",
+      "text": "Get My AI-Readiness Score",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 5,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "upload-card",
+          "testid": "",
+          "childIndex": 5
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]/button",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('button', { name: 'Get My AI-Readiness Score' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "upload-card __rec_h",
+      "testid": "upload-card",
+      "text": "Upload Your Resume\n\nUse the latest version for the best results!\n\n+ Choose file (.pdf only, max file",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "upload-card"
+      },
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 3,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 3
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer?nonitro"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('upload-card').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "btn btn-gradian btn-full __rec_h",
+      "testid": "",
+      "text": "Get My AI-Readiness Score",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 5,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "upload-card",
+          "testid": "upload-card",
+          "childIndex": 5
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]/button",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer?nonitro"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('button', { name: 'Get My AI-Readiness Score' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "upload",
+    "filePath": "/Users/apple/Downloads/Name_ Arjun Mehta (5).pdf",
+    "data": {
+      "tag": "input",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "file",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": "/input"
+    },
+    "best": null
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "btn btn-gradian btn-full __rec_h",
+      "testid": "",
+      "text": "Get My AI-Readiness Score",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 5,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "upload-card",
+          "testid": "upload-card",
+          "childIndex": 5
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]/button",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer?nonitro"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('button', { name: 'Get My AI-Readiness Score' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "loader __rec_h",
+      "testid": "",
+      "text": "Uploading...",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "uploadArea",
+          "className": "upload-area",
+          "testid": "upload-area",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "upload-card",
+          "testid": "upload-card",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer?nonitro"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .loader",
+      "expr": "page.locator('.loader').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "wait-for-element",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "result-left-box __rec_h",
+      "testid": "ai-readiness-overview",
+      "text": "Your AI-Readiness Score\n\nYou have a strong technical foundation and backend expertise, making you we",
+      "placeholder": "",
+      "ariaLabel": "AI readiness overview",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "ai-readiness-overview"
+      },
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "result-section-body-left",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "result-section-body section-y-space ",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "container result-section",
+          "testid": "results-summary-section",
+          "childIndex": -1
+        },
+        {
+          "tag": "main",
+          "id": "results-content",
+          "className": "",
+          "testid": "results-main-content",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/section/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/result-ai-quotient-analyzer?54dd8907-a563-4c96-91ae-55b9626f5aa1"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('ai-readiness-overview').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    },
+    "timeoutMs": 60000
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "h5",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "",
+      "text": "Your AI-Readiness Score",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "result-left-box",
+          "testid": "ai-readiness-overview",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "result-section-body-left",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "result-section-body section-y-space ",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "container result-section",
+          "testid": "results-summary-section",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/section/div[2]/div/div/h5",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/result-ai-quotient-analyzer?54dd8907-a563-4c96-91ae-55b9626f5aa1"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('heading', { name: 'Your AI-Readiness Score' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  }
+]

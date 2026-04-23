@@ -1,0 +1,2253 @@
+[
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "h3",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-h3 text-center m-auto css-1rwh0xx __rec_h",
+      "testid": "resume-analysis-landing__heading",
+      "text": "Craft the Resume FAANG\nRecruiters Want.",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis landing heading",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-landing__heading"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": 0
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/h3",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-landing__heading').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-body1 mt-6 text-center hidden md:block css-4kdt5n __rec_h",
+      "testid": "resume-analysis-landing__subtitle",
+      "text": "Fine tune your resume with insights from FAANG+ recruiters.",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis landing subtitle",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-landing__subtitle"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": 1
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/p",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-landing__subtitle').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "resume-analysis-stepper",
+      "text": "Upload Your Resume\n\nMake sure to use the latest versions of your resume to get the best results.\n\nCh",
+      "placeholder": "",
+      "ariaLabel": "Resume analysis stepper",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-stepper",
+        "data-sentry-component": "ResumeAnalysisStepper",
+        "data-sentry-source-file": "index.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation4 MuiCard-root m-auto overflow-visible max-w-[700px] mt-6 md:mt-12 css-9uvvgb",
+          "testid": "resume-analysis-page__stepper-card",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg p-6 md:pt-8 css-1qsxih2",
+          "testid": "resume-analysis-page",
+          "childIndex": -1
+        },
+        {
+          "tag": "main",
+          "id": "main-content",
+          "className": "",
+          "testid": "body-layout__main",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-stepper').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "input",
+      "id": "upload-file-input",
+      "className": "css-1bigxrc",
+      "testid": "upload-file__input",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "Choose File (.pdf)",
+      "role": "",
+      "inputType": "file",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "upload-file__input"
+      },
+      "siblingIndex": 2,
+      "parents": [
+        {
+          "tag": "label",
+          "id": "",
+          "className": "border cursor-pointer border-dashed border-gray-300 bg-white w-full block p-4 text-center rounded-lg MuiBox-root css-0",
+          "testid": "upload-file__upload-area",
+          "childIndex": 2
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-upload__file-section",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "//*[@id=\"upload-file-input\"]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('upload-file__input').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "label",
+      "id": "",
+      "className": "border cursor-pointer border-dashed border-gray-300 bg-white w-full block p-4 text-center rounded-lg MuiBox-root css-0 __rec_h",
+      "testid": "upload-file__upload-area",
+      "text": "Choose File (.pdf)",
+      "placeholder": "",
+      "ariaLabel": "File upload area",
+      "role": "group",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "upload-file__upload-area"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-upload__file-section",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div/label",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('upload-file__upload-area').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "body",
+      "id": "",
+      "className": "__className_f367f3",
+      "testid": "body",
+      "text": "Learn how to ace tech interviews in our session by FAANG experts.\n\nBook Your Session!\nCraft the Resu",
+      "placeholder": "",
+      "ariaLabel": "Page body with background",
+      "role": "document",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "body",
+        "data-sentry-element": "Body",
+        "data-sentry-component": "Body",
+        "data-sentry-source-file": "index.tsx"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "html",
+          "id": "",
+          "className": "",
+          "testid": "root-layout",
+          "childIndex": 1
+        }
+      ],
+      "absoluteXPath": "/html/body",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('body').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "upload",
+    "filePath": "/Users/apple/Downloads/Name_ dhanunjaya (7).pdf",
+    "data": {
+      "tag": "input",
+      "id": "upload-file-input",
+      "className": "css-1bigxrc",
+      "testid": "upload-file__input",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "Choose File (.pdf)",
+      "role": "",
+      "inputType": "file",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "upload-file__input"
+      },
+      "siblingIndex": 2,
+      "parents": [
+        {
+          "tag": "label",
+          "id": "",
+          "className": "border cursor-pointer border-dashed border-gray-300 bg-white w-full block p-4 text-center rounded-lg MuiBox-root css-0",
+          "testid": "upload-file__upload-area",
+          "childIndex": 2
+        }
+      ],
+      "absoluteXPath": "//*[@id=\"upload-file-input\"]"
+    },
+    "best": null
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth py-2 capitalize mt-6 md:mt-8 css-1wtdko __rec_h",
+      "testid": "resume-upload__proceed-btn",
+      "text": "Proceed",
+      "placeholder": "",
+      "ariaLabel": "Proceed",
+      "role": "",
+      "inputType": "button",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-upload__proceed-btn",
+        "data-sentry-element": "Button",
+        "data-sentry-source-file": "ResumeUpload.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "flex gap-4 MuiBox-root css-0",
+          "testid": "resume-upload__actions",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div[2]/button",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": null
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-body2 MuiTypography-alignCenter css-5o7yp6 __rec_h",
+      "testid": "resume-analysis-loading__text",
+      "text": "Analysing your resume...",
+      "placeholder": "",
+      "ariaLabel": "Loading text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-loading__text",
+        "data-sentry-element": "Typography",
+        "data-sentry-source-file": "ResumeAnalysisLoading.tsx"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiStack-root overflow-hidden css-wkpw2c",
+          "testid": "resume-analysis-loading",
+          "childIndex": 1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div/p",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-loading__text').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "wait-for-element",
+    "data": {
+      "tag": "h5",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-h5 css-17dglep __rec_h",
+      "testid": "role-target-step__heading",
+      "text": "What role are you targeting?",
+      "placeholder": "",
+      "ariaLabel": "Role target heading",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "role-target-step__heading",
+        "data-sentry-element": "Typography",
+        "data-sentry-source-file": "RoleTargetStep.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "role-target-step__content",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-6 md:p-8 md:last:pb-8 css-1qw96cp",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div[2]/h5",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('role-target-step__heading').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    },
+    "timeoutMs": 60000
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary capitalize text-nowrap font-normal text-black py-2 px-4 border border-solid border-secondary leading-5 bg-secondary css-os1whf __rec_h",
+      "testid": "options-selector__option--0",
+      "text": "Senior Backend Engineer",
+      "placeholder": "",
+      "ariaLabel": "Senior Backend Engineer",
+      "role": "radio",
+      "inputType": "button",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "options-selector__option--0"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiStack-root css-kvb41a",
+          "testid": "options-selector",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-4 MuiBox-root css-13o7eu2",
+          "testid": "radio-accordion__content--0",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCardContent-root p-4 css-1qw96cp",
+          "testid": "radio-accordion__card-content--0",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiCard-root rounded-xl border relative border-secondary-03  bg-surface-3 css-1rtk967",
+          "testid": "radio-accordion__card--0",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div[2]/div/div/div/div[2]/div/button",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('options-selector__option--0').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth py-2 mt-6 md:mt-8 capitalize css-1wtdko __rec_h",
+      "testid": "role-target-step__submit-btn",
+      "text": "Submit",
+      "placeholder": "",
+      "ariaLabel": "Submit role target",
+      "role": "button",
+      "inputType": "button",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "role-target-step__submit-btn",
+        "data-sentry-element": "Button",
+        "data-sentry-source-file": "RoleTargetStep.tsx"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiStack-root css-1ps3d0q",
+          "testid": "role-target-step__actions",
+          "childIndex": 1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "role-target-step__content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div[2]/div[4]/button[2]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": null
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-body2 MuiTypography-alignCenter css-5o7yp6 __rec_h",
+      "testid": "resume-analysis-loading__text",
+      "text": "Analysing your resume...",
+      "placeholder": "",
+      "ariaLabel": "Loading text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-analysis-loading__text",
+        "data-sentry-element": "Typography",
+        "data-sentry-source-file": "ResumeAnalysisLoading.tsx"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiStack-root overflow-hidden css-wkpw2c",
+          "testid": "resume-analysis-loading",
+          "childIndex": 1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "role-target-step__loading",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mt-6 md:mt-8",
+          "testid": "resume-analysis-stepper__step-content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-analysis-stepper",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div[2]/div/div/div[2]/div/div/p",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-analysis-loading__text').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "wait-for-element",
+    "data": {
+      "tag": "h4",
+      "id": "",
+      "className": "__className_050c30 text-xl md:text-[32px] leading-8 text-primary font-bold __rec_h",
+      "testid": "results-page__title",
+      "text": "Analysis Results",
+      "placeholder": "",
+      "ariaLabel": "Analysis results page title",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "results-page__title"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "flex mb-6 MuiBox-root css-1n5rntj",
+          "testid": "results-page__header",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg md:mt-6 xs:mt-4 px-6 css-1qsxih2",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiBox-root css-0",
+          "testid": "results-page__content",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "min-h-calc-100vh-160px MuiBox-root css-0",
+          "testid": "results-page",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div/h4",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('results-page__title').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    },
+    "timeoutMs": 60000
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "button",
+      "id": "",
+      "className": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary text-xs capitalize px-3 py-2 rounded-[4px] min-w-28 md:min-w-60 bg-secondary-03 text-primary-01 font-semibold css-os1whf __rec_h",
+      "testid": "results-page__resume-insights-tab",
+      "text": "Resume Insights",
+      "placeholder": "",
+      "ariaLabel": "Resume insights tab",
+      "role": "tab",
+      "inputType": "button",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "results-page__resume-insights-tab",
+        "data-sentry-element": "Button",
+        "data-sentry-source-file": "page.tsx"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-[6px] md:h-12 whitespace-nowrap bg-white rounded-lg md:border border-[#C2C2C2] w-max mr-auto md:mx-0 MuiBox-root css-0",
+          "testid": "results-page__tabs",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "flex items-center justify-between mb-4 MuiBox-root css-0",
+          "testid": "results-page__tabs-header",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root md:bg-white rounded-xl md:p-8 mt-8 md:shadow-shadowBlue xs:mb-4 sm:mb-16 css-rfnosa",
+          "testid": "results-page__main-card",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiContainer-root MuiContainer-maxWidthLg md:mt-6 xs:mt-4 px-6 css-1qsxih2",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div/div/button",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('results-page__resume-insights-tab').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-md-12 rounded-lg px-3 md:p-4 border border-solid cursor-pointer h-max inline-block hidden md:block text-primary bg-surface-3 !border-primary py-2 css-we0np1 __rec_h",
+      "testid": "resume-results-side-panel__tab--0",
+      "text": "Score Analysis\n\nFind your resume's overall effectiveness in key areas like skills, education, and ex",
+      "placeholder": "",
+      "ariaLabel": "Score Analysis panel tab",
+      "role": "button",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-results-side-panel__tab--0"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "nav",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-5 css-bv3f15",
+          "testid": "resume-insights__side-column",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root md:bg-white rounded-xl md:p-8 mt-8 md:shadow-shadowBlue xs:mb-4 sm:mb-16 css-rfnosa",
+          "testid": "results-page__main-card",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/nav/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-results-side-panel__tab--0').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "h1",
+      "id": "",
+      "className": "text-sm font-medium __rec_h",
+      "testid": "resume-results-side-panel__tab-title--0",
+      "text": "Score Analysis",
+      "placeholder": "",
+      "ariaLabel": "Score Analysis heading",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-results-side-panel__tab-title--0"
+      },
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root flex gap-2 css-cadl0k",
+          "testid": "",
+          "childIndex": 1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item md:mb-3 css-ja9bxb",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-md-12 rounded-lg px-3 md:p-4 border border-solid cursor-pointer h-max inline-block hidden md:block text-primary bg-surface-3 !border-primary py-2 css-we0np1",
+          "testid": "resume-results-side-panel__tab--0",
+          "childIndex": -1
+        },
+        {
+          "tag": "nav",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-5 css-bv3f15",
+          "testid": "resume-insights__side-column",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/nav/div/div/div/h1",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-results-side-panel__tab-title--0').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-body1 text-sm text-[#3D3D3D] css-z45drr __rec_h",
+      "testid": "resume-results-side-panel__tab-summary--0",
+      "text": "Find your resume's overall effectiveness in key areas like skills, education, and experience. See hi",
+      "placeholder": "",
+      "ariaLabel": "Score Analysis summary text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-results-side-panel__tab-summary--0"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "span",
+          "id": "",
+          "className": "hidden md:block",
+          "testid": "resume-results-side-panel__tab-summary-wrapper--0",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-md-12 rounded-lg px-3 md:p-4 border border-solid cursor-pointer h-max inline-block hidden md:block text-primary bg-surface-3 !border-primary py-2 css-we0np1",
+          "testid": "resume-results-side-panel__tab--0",
+          "childIndex": -1
+        },
+        {
+          "tag": "nav",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-5 css-bv3f15",
+          "testid": "resume-insights__side-column",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/nav/div/span/p",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-results-side-panel__tab-summary--0').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "section",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "resume-score-analysis",
+      "text": "Score Analysis\nYour resume is highly suited for the Senior Backend Engineer role, with strong alignm",
+      "placeholder": "",
+      "ariaLabel": "Score analysis section",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-score-analysis"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root md:bg-white rounded-xl md:p-8 mt-8 md:shadow-shadowBlue xs:mb-4 sm:mb-16 css-rfnosa",
+          "testid": "results-page__main-card",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-score-analysis').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "h1",
+      "id": "resume-score-analysis-heading",
+      "className": "text-sm font-semibold mb-2 text-black __rec_h",
+      "testid": "resume-score-analysis__heading",
+      "text": "Score Analysis",
+      "placeholder": "",
+      "ariaLabel": "Score analysis heading",
+      "role": "heading",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-score-analysis__heading"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": 0
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "//*[@id=\"resume-score-analysis-heading\"]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-score-analysis__heading').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiTypography-root MuiTypography-caption text-xs css-zp1zz3 __rec_h",
+      "testid": "read-more",
+      "text": "Your resume is highly suited for the Senior Backend Engineer role, with strong alignment in skills, ",
+      "placeholder": "",
+      "ariaLabel": "Supplementary text",
+      "role": "note",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "read-more"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "mb-4 MuiBox-root css-0",
+          "testid": "resume-score-analysis__summary",
+          "childIndex": 0
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('read-more').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt __rec_h",
+      "testid": "resume-score-analysis__overall-accordion",
+      "text": "87\nOverall (2)",
+      "placeholder": "",
+      "ariaLabel": "Overall (2) accordion region",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-score-analysis__overall-accordion"
+      },
+      "siblingIndex": 2,
+      "parents": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": 2
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[2]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-score-analysis__overall-accordion').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiAccordionSummary-content flex items-center m-0 MuiAccordionSummary-contentGutters css-l0jafl __rec_h",
+      "testid": "",
+      "text": "87\nOverall (2)",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "Overall",
+          "className": "MuiButtonBase-root MuiAccordionSummary-root min-h-max xs:mb-3 mb-4 items-center xs:px-3 px-4 MuiAccordionSummary-gutters css-1oqimao",
+          "testid": "accordion__summary",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt",
+          "testid": "resume-score-analysis__overall-accordion",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[2]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .MuiAccordionSummary-content",
+      "expr": "page.locator('.MuiAccordionSummary-content').filter({ visible: true }).first()",
+      "total": 4,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your skills and experience align very well with the job requirements, particularly in backend develo",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Overall-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Overall-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[2]/div[2]/div/div/div/div/div/div/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your educational background and certifications further strengthen your suitability for the role.",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Overall-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Overall-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[2]/div[2]/div/div/div/div/div/div[2]/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt __rec_h",
+      "testid": "resume-score-analysis__skills-accordion",
+      "text": "85\nSkills (3)",
+      "placeholder": "",
+      "ariaLabel": "Skills (3) accordion region",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-score-analysis__skills-accordion"
+      },
+      "siblingIndex": 3,
+      "parents": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": 3
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-score-analysis__skills-accordion').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt __rec_h",
+      "testid": "resume-score-analysis__skills-accordion",
+      "text": "85\nSkills (3)",
+      "placeholder": "",
+      "ariaLabel": "Skills (3) accordion region",
+      "role": "region",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "resume-score-analysis__skills-accordion"
+      },
+      "siblingIndex": 3,
+      "parents": [
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": 3
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container MuiGrid-item css-93osd7",
+          "testid": "resume-insights__layout",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "",
+          "testid": "resume-insights",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('resume-score-analysis__skills-accordion').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiAccordionSummary-content flex items-center m-0 MuiAccordionSummary-contentGutters css-l0jafl __rec_h",
+      "testid": "",
+      "text": "85\nSkills (3)",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "Skills",
+          "className": "MuiButtonBase-root MuiAccordionSummary-root min-h-max xs:mb-3 mb-4 items-center xs:px-3 px-4 MuiAccordionSummary-gutters css-1oqimao",
+          "testid": "accordion__summary",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt",
+          "testid": "resume-score-analysis__skills-accordion",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .MuiAccordionSummary-content",
+      "expr": "page.locator('.MuiAccordionSummary-content').filter({ visible: true }).first()",
+      "total": 4,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your resume matches over 80% of the required skills, including Java, Python, RESTful API design, and",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]/div[2]/div/div/div/div/div/div/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "You have demonstrated implementation of these skills in your work experience, such as designing micr",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]/div[2]/div/div/div/div/div/div[2]/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6 __rec_h",
+      "testid": "explanation-card",
+      "text": "Missing skills include Ruby, Node.js, and server-side templating languages.",
+      "placeholder": "",
+      "ariaLabel": "Explanation point",
+      "role": "group",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card"
+      },
+      "siblingIndex": 2,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": 2
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Skills-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiCollapse-wrapperInner MuiCollapse-vertical css-8atqhb",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[3]/div[2]/div/div/div/div/div/div[3]",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiAccordionSummary-content flex items-center m-0 MuiAccordionSummary-contentGutters css-l0jafl __rec_h",
+      "testid": "",
+      "text": "80\nEducation (2)",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "Education",
+          "className": "MuiButtonBase-root MuiAccordionSummary-root min-h-max xs:mb-3 mb-4 items-center xs:px-3 px-4 MuiAccordionSummary-gutters css-1oqimao",
+          "testid": "accordion__summary",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt",
+          "testid": "resume-score-analysis__education-accordion",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[4]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .MuiAccordionSummary-content",
+      "expr": "page.locator('.MuiAccordionSummary-content').filter({ visible: true }).first()",
+      "total": 4,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "You hold a B.Tech in Computer Science, which matches the job's requirement for a Bachelor's degree i",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Education-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Education-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[4]/div[2]/div/div/div/div/div/div/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your certifications in AWS and Kubernetes add value, though a Master's degree is mentioned as a plus",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Education-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Education-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[4]/div[2]/div/div/div/div/div/div[2]/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "div",
+      "id": "",
+      "className": "MuiAccordionSummary-content flex items-center m-0 MuiAccordionSummary-contentGutters css-l0jafl __rec_h",
+      "testid": "",
+      "text": "90\nExperience (3)",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "Experience",
+          "className": "MuiButtonBase-root MuiAccordionSummary-root min-h-max xs:mb-3 mb-4 items-center xs:px-3 px-4 MuiAccordionSummary-gutters css-1oqimao",
+          "testid": "accordion__summary",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters mb-4 xs:pt-3 pt-4 before:content-none border-BorderColor-3 border-[0.5px] rounded-lg sm:pt-4 last:mb-0 w-full css-1elj4mt",
+          "testid": "resume-score-analysis__experience-accordion",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "",
+          "testid": "resume-score-analysis",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-item MuiGrid-grid-sm-12 MuiGrid-grid-md-7 md:ps-12 css-1qnflqd",
+          "testid": "resume-insights__main-panel",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[5]/div/div",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .MuiAccordionSummary-content",
+      "expr": "page.locator('.MuiAccordionSummary-content').filter({ visible: true }).first()",
+      "total": 4,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "assert-text",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "You have 8 years of experience, which aligns well with the job's requirement of 5-8 years.",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[5]/div[2]/div/div/div/div/div/div/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your current and past job titles as Backend Engineer and Senior Backend Engineer are a strong match ",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[5]/div[2]/div/div/div/div/div/div[2]/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "__rec_h",
+      "testid": "explanation-card__text",
+      "text": "Your experience in leading projects and mentoring aligns with the job's leadership requirements.",
+      "placeholder": "",
+      "ariaLabel": "Explanation text",
+      "role": "text",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {
+        "data-testid": "explanation-card__text"
+      },
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "p-3 rounded-lg bg-surface-5 text-xs flex gap-2 w-full undefined MuiBox-root css-1iymgp6",
+          "testid": "explanation-card",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "MuiGrid-root MuiGrid-container css-1wr7fw5",
+          "testid": "results-accordion__points",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordionDetails-root pt-0 css-u7qq7e",
+          "testid": "accordion__details",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "Experience-content",
+          "className": "MuiAccordion-region",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/main/div/div/div/div[2]/div[2]/div/section/section/div[5]/div[2]/div/div/div/div/div/div[3]/span",
+      "_event": "click",
+      "_frameUrl": "https://ikiq-stage.interviewkickstart.com/resume-analysis/results/600402f3-ca52-4f65-9c04-a78126bcb9ac?tab=resume-insights"
+    },
+    "best": {
+      "p": 1,
+      "label": "getByTestId",
+      "expr": "page.getByTestId('explanation-card__text').filter({ visible: true }).first()",
+      "total": 10,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  }
+]

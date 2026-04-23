@@ -1,0 +1,248 @@
+[
+  {
+    "mode": "click",
+    "data": {
+      "tag": "p",
+      "id": "",
+      "className": "hero-title-span __rec_h",
+      "testid": "",
+      "text": "Find Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 1,
+      "parents": [
+        {
+          "tag": "h1",
+          "id": "",
+          "className": "hero-title",
+          "testid": "",
+          "childIndex": 1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1/p",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .hero-title-span",
+      "expr": "page.locator('.hero-title-span').filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "span",
+      "id": "",
+      "className": "text-primary __rec_h",
+      "testid": "",
+      "text": "AI-Ready",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "h1",
+          "id": "",
+          "className": "hero-title",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1/span",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 8,
+      "label": "CSS .text-primary",
+      "expr": "page.locator('.text-primary').filter({ visible: true }).first()",
+      "total": 2,
+      "visCount": 1,
+      "enabled": true,
+      "usedFirst": true
+    }
+  },
+  {
+    "mode": "wait",
+    "ms": 0,
+    "_autoWait": "domcontentloaded",
+    "data": {
+      "tag": "",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": ""
+    },
+    "best": null
+  },
+  {
+    "mode": "wait",
+    "ms": 0,
+    "_autoWait": "domcontentloaded",
+    "data": {
+      "tag": "",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": ""
+    },
+    "best": null
+  },
+  {
+    "mode": "click",
+    "data": {
+      "tag": "h1",
+      "id": "",
+      "className": "hero-title __rec_h",
+      "testid": "",
+      "text": "Is Your Resume AI-Ready?\n\nFind Out in Just a Minute.",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "currentValue": "",
+      "currentChecked": false,
+      "siblingIndex": 0,
+      "parents": [
+        {
+          "tag": "div",
+          "id": "",
+          "className": "hero-content",
+          "testid": "",
+          "childIndex": 0
+        },
+        {
+          "tag": "div",
+          "id": "",
+          "className": "container hero-container p-md-0",
+          "testid": "",
+          "childIndex": -1
+        },
+        {
+          "tag": "section",
+          "id": "",
+          "className": "hero",
+          "testid": "",
+          "childIndex": -1
+        }
+      ],
+      "absoluteXPath": "/html/body/section/div/div/h1",
+      "_event": "click",
+      "_frameUrl": "https://staging-07b2-interviewkickstart.wpcomstaging.com/ai-quotient-analyzer"
+    },
+    "best": {
+      "p": 3,
+      "label": "getByRole",
+      "expr": "page.getByRole('heading', { name: 'Is Your Resume AI-Ready?\\n\\nFind Out in Just a Minute.' }).filter({ visible: true })",
+      "total": 1,
+      "visCount": 1,
+      "enabled": true
+    }
+  },
+  {
+    "mode": "wait",
+    "ms": 0,
+    "_autoWait": "domcontentloaded",
+    "data": {
+      "tag": "",
+      "id": "",
+      "className": "",
+      "testid": "",
+      "text": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "role": "",
+      "inputType": "",
+      "name": "",
+      "href": "",
+      "dataAttrs": {},
+      "siblingIndex": -1,
+      "parents": [],
+      "absoluteXPath": ""
+    },
+    "best": null
+  }
+]
